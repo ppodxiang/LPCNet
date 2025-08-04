@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "lpcnet_private.h": "c",
+        "freq.h": "c",
+        "lpcnet.h": "c"
+    }
+}
